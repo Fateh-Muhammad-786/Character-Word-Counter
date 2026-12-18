@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Character & Word Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Character & Word Counter</h1>
+            <p>Write your text and track characters and words in real-time.</p>
+        </div>
+
+        <textarea id="msg" maxlength="100" placeholder="Start typing your text here..."
+            aria-label="Enter your text"></textarea>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h2 id="charCount">0</h2>
+                <p>Characters</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="wordCount">0</h2>
+                <p>Words</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="remaining">100</h2>
+                <p>Remaining</p>
+            </div>
+
+        </div>
+
+        <div class="progress-section">
+
+            <div class="progress-info">
+                <span>Character Limit</span>
+                <span id="percentage">0%</span>
+            </div>
+
+            <div class="progress-bar" role="progressbar" aria-label="Character limit used" aria-valuemin="0"
+                aria-valuemax="100" aria-valuenow="0" id="progressBar">
+                <div class="progress" id="progress"></div>
+            </div>
+
+        </div>
+
+        <p class="message" id="message" aria-live="polite"></p>
+
+        <button class="clear-btn" id="clearBtn" type="button">
+            Clear Text
+        </button>
+
+        <div class="footer">
+            <p>Designed & Developed by Fateh Muhammad</p>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
